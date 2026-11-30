@@ -36,31 +36,31 @@ designed to reduce cognitive load and offer humane alternatives to traditional s
 These groups, collectively known as **MultAbilities**, focus on the unique challenges of navigating overlapping
 disabilities.
 
-### MultAbilities (Slack)
+#### MultAbilities (Slack)
 
 A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape. Includes Sable, an AI assistant who can answer questions about the project, explain concepts, and help you find what you need.
 
 - **Join:** Slack is invite-based. Email me at [lanie@lanie.work](mailto:lanie@lanie.work) or use the [contact form](/contact/) and mention MultAbilities, and I'll send you an invite.
 
-### MultAbilities (GroupMe)
+#### MultAbilities (GroupMe)
 
 Our main outpost for people who prefer the simplicity of a linear text stream or SMS-based participation.
 
 - **Join:** [MultAbilities on GroupMe](https://groupme.com/join_group/114195450/QWvnthif)
 
-### MultAbilities (Groups.io)
+#### MultAbilities (Groups.io)
 
 A structured, low-pressure space for long-form discussion and resource archiving.
 
 - **Join:** [MultAbilities on Groups.io](https://groups.io/g/MultAbilities/)
 
-### MultAbilities (Discord)
+#### MultAbilities (Discord)
 
 A space for real-time text conversation and community engagement.
 
 - **Join:** [MultAbilities on Discord](https://discord.gg/8YDDFN2QD)
 
-### Multiple Disabilities Peer to Peer Support Group (Facebook)
+#### Multiple Disabilities Peer to Peer Support Group (Facebook)
 
 A broad hub for connection and shared community history. This group keeps its original name to maintain its established
 presence following a community merger.
@@ -68,17 +68,17 @@ presence following a community merger.
 - **Join:**
   [Multiple Disabilities Peer to Peer Support Group on Facebook](https://www.facebook.com/groups/multipledisabilities)
 
-## Gaming Communities
+### Gaming Communities
 
-### Beyond Audio Gaming (Discord)
+#### Beyond Audio Gaming (Discord)
 
 A gaming community for blind, low-vision, and text-first players, and anyone who enjoys games that don't rely on audio or graphics as their main way of giving information. Whether you're into MUDs, interactive fiction, roguelikes, deckbuilders, incremental games, sorting and match-three puzzles, or anything else playable by screen reader, text, or accessibility mods, there's a place for you. Includes a searchable game recommendations forum tagged by platform, genre, and setup or accessibility needs, plus channels for general gaming chat, co-op and multiplayer organizing, and game dev and accessibility workarounds.
 
 - **Join:** [Beyond Audio Gaming on Discord](https://discord.gg/pB9ZWCE7E)
 
-## Faith-Based Support
+### Faith-Based Support
 
-### Imago Dei Disability Fellowship
+#### Imago Dei Disability Fellowship
 
 A dedicated space for Christians with any disability to find peer support and spiritual community.
 
