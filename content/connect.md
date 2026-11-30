@@ -68,6 +68,14 @@ presence following a community merger.
 - **Join:**
   [Multiple Disabilities Peer to Peer Support Group on Facebook](https://www.facebook.com/groups/multipledisabilities)
 
+## Gaming Communities
+
+### Beyond Audio Gaming (Discord)
+
+A gaming community for blind, low-vision, and text-first players, and anyone who enjoys games that don't rely on audio or graphics as their main way of giving information. Whether you're into MUDs, interactive fiction, roguelikes, deckbuilders, incremental games, sorting and match-three puzzles, or anything else playable by screen reader, text, or accessibility mods, there's a place for you. Includes a searchable game recommendations forum tagged by platform, genre, and setup or accessibility needs, plus channels for general gaming chat, co-op and multiplayer organizing, and game dev and accessibility workarounds.
+
+- **Join:** [Beyond Audio Gaming on Discord](https://discord.gg/pB9ZWCE7E)
+
 ## Faith-Based Support
 
 ### Imago Dei Disability Fellowship
