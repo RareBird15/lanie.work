@@ -4,6 +4,12 @@
 
 exclude: ^(public/|resources/_gen/|\.hugo_build\.lock|\.venv/|\.venv-workers/|venv/|__pycache__/|node_modules/|vendor/|reports/|\.wrangler/|services/form-handler/python_modules/|themes/)
 
+# Pin the Node version for node-language hooks (markdownlint). On Windows,
+# pre-commit cannot reuse the system Node, and nodeenv's auto-detection can
+# pick an unreleased version and crash. Pinning avoids that.
+default_language_version:
+  node: 24.19.0
+
 repos:
   # General file checks
   - repo: https://github.com/pre-commit/pre-commit-hooks
