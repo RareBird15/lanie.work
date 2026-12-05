@@ -28,7 +28,7 @@ It doesn't work for me. I'm not one disability. A lot of us aren't.
 
 I am blind. I am autistic. I have rheumatoid arthritis, fibromyalgia, idiopathic intracranial hypertension, gastroparesis, and more, and a body that has been fighting itself for 34 years. I don't have one accessibility need. I have a dozen, and they interact with each other in ways no checklist can hold.
 
-## They do not add. They multiply.
+## They do not add. They multiply
 
 When you have multiple disabilities, they don't add. They multiply. They can also conflict.
 
