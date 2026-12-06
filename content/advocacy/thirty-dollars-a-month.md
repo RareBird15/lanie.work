@@ -5,16 +5,14 @@ draft: false
 categories:
   - Advocacy
 tags:
-  - SSI
-  - nursing home
-  - Medicaid
+  - ssi
+  - nursing-home
+  - medicaid
   - disability
   - money
 slug: thirty-dollars-a-month
 description: "When you go into a nursing home, Social Security cuts your SSI to $30 a month. Here's what $30 a month actually has to cover."
 ---
-
-# Thirty Dollars a Month
 
 When you go into a nursing home, Social Security cuts your SSI check to $30 a month.
 
