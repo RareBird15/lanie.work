@@ -80,7 +80,9 @@ This can include:
 - Editing for clarity and meaning: does this read right, and is anything wrong with what it says?
 - Reviewing help pages, guides, and announcements so real readers can follow them.
 
-I can share before-and-after samples on request, so you can see what the edit does before you hire me.
+You can see [three practice before-and-after samples](https://lanie.work/editing-samples/). Each sample shows the original text, my rewrite, and notes on what changed and why. These are practice samples, not client work, so you can see what the edit does before you hire me.
+
+Plain-language editing is $40 an hour. Contact me for project pricing if you prefer a flat rate.
 
 ### Setup Instructions and Documentation Feedback
 
