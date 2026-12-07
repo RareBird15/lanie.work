@@ -3,29 +3,24 @@ title: Services
 slug: services
 date: 2026-04-13
 description:
-  Accessibility, usability, and product feedback from a blind, autistic, and chronically ill assistive technology user.
+  Accessibility, usability, and product feedback, and plain-language content editing, from a blind, autistic, and chronically ill assistive technology user.
 showDate: false
 showTableOfContents: true
 ---
 
-I'm currently available for freelance accessibility, usability, and product feedback work. I test websites, apps, games,
-developer tools, and technical workflows from the perspective of a blind, autistic, and chronically ill assistive
-technology user.
+I'm currently available for freelance accessibility, usability, and product feedback work, and for plain-language content editing. I test websites, apps, and games, and edit text, from the perspective of a blind, autistic, and chronically ill assistive technology user.
 
 My focus is practical. I help teams understand where real users get blocked, confused, overloaded, or excluded.
 
-I don't provide legal accessibility audits, WCAG certification, VPATs, or formal compliance sign-off. Instead, I provide
-lived-experience feedback on whether a product is actually usable, understandable, and humane.
+I don't provide legal accessibility audits, WCAG certification, VPATs, or formal compliance sign-off. Instead, I provide lived-experience feedback on whether a product is actually usable, understandable, and humane.
 
 ## My Perspective
 
 I don't just look for broken code; I look for broken experiences.
 
-My testing is grounded in daily experience with blindness, neurodivergence, chronic illness, fatigue, cognitive load,
-and assistive technology. I pay attention to barriers that automated tools and checklists often miss.
+My testing is grounded in daily experience with blindness, neurodivergence, chronic illness, fatigue, cognitive load, and assistive technology. I pay attention to barriers that automated tools and checklists often miss.
 
-I evaluate technology through the framework I document in my **[Accessibility Notes](/accessibility-notes/).**,
-including:
+I evaluate technology through the framework I document in my **[Accessibility Notes](/accessibility-notes/).**, including:
 
 - **Keyboard-Centricity:** Is the tool fully usable without a mouse?
 - **Screen Reader Usability:** Does the experience work clearly with NVDA and standard keyboard navigation?
@@ -38,8 +33,7 @@ including:
 
 ### Accessibility and Usability Testing
 
-I can test a specific website, app, workflow, form, onboarding process, account setup, or feature using NVDA and
-keyboard navigation.
+I can test a specific website, app, workflow, form, onboarding process, account setup, or feature using NVDA and keyboard navigation.
 
 This can include feedback on:
 
@@ -53,8 +47,7 @@ This can include feedback on:
 
 ### Product Feedback from a Disabled User
 
-I can provide practical feedback on whether a product feels usable, predictable, and respectful from the perspective of
-someone who relies on assistive technology and has variable energy.
+I can provide practical feedback on whether a product feels usable, predictable, and respectful from the perspective of someone who relies on assistive technology and has variable energy.
 
 This is a good fit for:
 
@@ -67,8 +60,7 @@ This is a good fit for:
 
 ### Game and Interactive Media Accessibility Feedback
 
-I can evaluate games and interactive experiences for barriers that affect blind players and disabled users with
-additional access needs.
+I can evaluate games and interactive experiences for barriers that affect blind players and disabled users with additional access needs.
 
 My feedback can include:
 
@@ -78,18 +70,28 @@ My feedback can include:
 - Whether important information is available as stable text.
 - Whether the experience works for someone who cannot rely on sight, fast movement, or strong spatial orientation.
 
-### Developer Tool, CLI, and Documentation Feedback
+### Content Editing and Plain-Language Review
 
-I can test developer tools, command-line workflows, setup instructions, and technical onboarding from the perspective of
-a disabled accessibility advocate, technical generalist, and screen reader user.
+I can edit and rewrite text for clarity in subjects I know well: disability, accessibility, health, faith, and community life.
+
+This can include:
+
+- Rewriting dense or jargon-heavy passages in plain language.
+- Editing for clarity and meaning: does this read right, and is anything wrong with what it says?
+- Reviewing help pages, guides, and announcements so real readers can follow them.
+
+I can share before-and-after samples on request, so you can see what the edit does before you hire me.
+
+### Setup Instructions and Documentation Feedback
+
+I can follow setup instructions and read help pages and guides as written, from the perspective of a disabled screen reader user.
 
 This can include:
 
 - Trying setup instructions as written.
 - Identifying missing or confusing steps.
-- Testing command-line output with a screen reader.
 - Noting where documentation assumes sight, mouse use, or prior knowledge.
-- Giving feedback on whether a tool is approachable for disabled learners and developers.
+- Giving feedback on whether instructions are approachable for disabled readers.
 
 ### Focused Bug and Issue Notes
 
@@ -112,7 +114,7 @@ My services may be a good fit for:
 - Developers building tools for disabled users.
 - Companies that want feedback from an actual NVDA and keyboard user.
 - Game developers who want to understand nonvisual and low-spatial-access barriers.
-- Teams working on developer tools, CLI tools, documentation, onboarding, forms, or account workflows.
+- Teams working on documentation, onboarding, forms, or account workflows.
 - Researchers looking for lived-experience feedback from a multiply disabled technology user.
 - Disability organizations or community projects that want technology to be easier to use.
 
@@ -123,7 +125,6 @@ I can help with projects such as:
 - Testing a signup, login, onboarding, or checkout flow.
 - Reviewing whether a web app is usable without sight or a mouse.
 - Testing a form or settings page with NVDA and keyboard navigation.
-- Trying a developer tool or CLI workflow and identifying confusing steps.
 - Reviewing a help article, setup guide, or documentation page from a screen reader user's perspective.
 - Testing a game for nonvisual, low-spatial-access barriers.
 - Giving feedback on a disability, health, education, productivity, or community platform.
@@ -164,22 +165,17 @@ I can provide feedback in a structured format, such as:
 To make sure we're a good fit, here are the boundaries of my services:
 
 - **Not a legal compliance audit:** I don't provide WCAG certification, VPATs, ACRs, or legal accessibility sign-off.
-- **Not full regression QA:** I don't replace a dedicated QA team or test every feature in a large product after every
-  release.
+- **Not full regression QA:** I don't replace a dedicated QA team or test every feature in a large product after every release.
 - **Not visual design review:** I don't evaluate visual polish, branding, color, or layout aesthetics.
+- **Not formatting-rule proofreading:** I edit for clarity and meaning, not for checking dozens of formatting rules.
 - **Not emergency support:** I work best with flexible, asynchronous projects, not urgent same-day deadlines.
 
-What I do provide is practical, lived-experience feedback on whether a product is usable, understandable, and humane for
-disabled users.
+What I do provide is practical, lived-experience feedback on whether a product is usable, understandable, and humane for disabled users.
 
 ## Let's Work Together
 
-If you're building a product, tool, game, website, or workflow and want practical feedback from a disabled assistive
-technology user, I'd be glad to hear from you.
+If you're building a product, tool, game, website, or workflow and want practical feedback from a disabled assistive technology user, I'd be glad to hear from you.
 
-You can [book a usability testing session directly](https://calendar.app.google/PoC5QfW34pmc79ee8) (60 minutes, $75) or
-reach out through my [Contact Page](/contact/) with a short description of what you would like tested and what kind of
-feedback would be most helpful.
+You can [book a usability testing session directly](https://calendar.app.google/PoC5QfW34pmc79ee8) (60 minutes, $75) or reach out through my [Contact Page](/contact/) with a short description of what you would like tested and what kind of feedback would be most helpful.
 
-If you'd like to support my work beyond a testing engagement, visit my [Support page](/support/) for other ways to
-help, including Ko-fi, GitHub Sponsors, and my GoFundMe.
+If you'd like to support my work beyond a testing engagement, visit my [Support page](/support/) for other ways to help, including Ko-fi, GitHub Sponsors, and my GoFundMe.
