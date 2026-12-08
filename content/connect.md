@@ -42,11 +42,11 @@ A working community for people with multiple disabilities and the allies who wan
 
 - **Join:** Slack is invite-based. Email me at [lanie@lanie.work](mailto:lanie@lanie.work) or use the [contact form](/contact/) and mention MultAbilities, and I'll send you an invite.
 
-#### MultAbilities (GroupMe)
+#### MultAbilities (WhatsApp)
 
-Our main outpost for people who prefer the simplicity of a linear text stream or SMS-based participation.
+Our main outpost for real-time chat for multiply disabled people who want a simple place to talk, with no tech skills needed.
 
-- **Join:** [MultAbilities on GroupMe](https://groupme.com/join_group/114195450/QWvnthif)
+- **Join:** [MultAbilities on WhatsApp](https://chat.whatsapp.com/IFxAuUmUuDC0ke26KU14pw)
 
 #### MultAbilities (Groups.io)
 
@@ -82,8 +82,8 @@ A gaming community for blind, low-vision, and text-first players, and anyone who
 
 A dedicated space for Christians with any disability to find peer support and spiritual community.
 
-- **Platform:** GroupMe (Accessible via App or SMS)
-- **Join:** [Imago Dei on GroupMe](https://groupme.com/join_group/108240116/DyaeTWa0)
+- **Platform:** WhatsApp
+- **Join:** [Imago Dei on WhatsApp](https://chat.whatsapp.com/FlnLuYzyOUYFpGBaNcm0Qd)
 
 ## Book Time With Me
 
