@@ -50,7 +50,7 @@ beyond the fundraiser, you can:
 - [Ko-fi](https://ko-fi.com/rarebird15) — One-time tips or monthly support. No
   platform fees on tips.
 - [GitHub Sponsors](https://github.com/sponsors/RareBird15) — Sponsor my
-  open-source projects, including Everrealm, Alembic, Flask & Flame, and WordPredictor.
+  open-source projects, including Everrealm, Alembic, Flask & Flame, WordPredictor, and WindowState.
 
 My writing and tools are free and always will be. Support is appreciated and
 never expected.
