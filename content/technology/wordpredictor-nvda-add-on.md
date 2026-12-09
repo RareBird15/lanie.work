@@ -66,3 +66,5 @@ WordPredictor v0.5.0 is available now. It requires NVDA 2026.1 or later.
 **Download:** [github.com/RareBird15/wordpredictor](https://github.com/RareBird15/wordpredictor/releases/tag/v0.5.0)
 
 This is my first NVDA add-on. I'd love feedback from the community.
+
+For the latest version, see the [Projects page](/projects/).
