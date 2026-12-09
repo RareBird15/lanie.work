@@ -43,6 +43,7 @@ and accessibility vision, design game mechanics, and direct AI-assisted implemen
 
 - **Everrealm**: a kingdom-building game, in active development with regular releases.
 - **Alembic**: a text alchemy game, in alpha.
+- **Flask & Flame**: a water-sort alchemy game, version 1.0 released.
 
 ## Technical Background
 
@@ -56,6 +57,8 @@ ability to direct AI-assisted development.
   management.
 - **Accessibility Testing Tools:** NVDA (primary), JAWS, VoiceOver, and keyboard-driven testing across web, CLI, and
   game environments.
+
+I've also published two NVDA add-ons to the NVDA store, WordPredictor and WindowState — see my [Projects](/projects/) page.
 
 ## Operational IT Support
 
@@ -75,24 +78,4 @@ believe good technology should be an act of care, not just a feat of engineering
 
 ## Featured Projects
 
-### Everrealm
-
-**Everrealm** is a screen-reader-first kingdom-building game designed for blind and multiply disabled players. I direct
-the game's design, accessibility vision, and development roadmap, working with AI-assisted implementation to build
-mechanics that prioritize nonvisual access, low cognitive load, and keyboard-centric play.
-
-The game is in active development with regular releases on GitHub.
-
-- **[Everrealm on GitHub](https://github.com/rarebird15/everrealm)** – Explore the game, contribute, or follow
-  development.
-
-### Alembic
-
-**Alembic** is a screen-reader-first text alchemy game. Start with four elements (Fire, Water, Earth, and Air) and
-combine them two at a time to discover 132 elements and chase 26 milestone goals, every one with a short line of flavor
-read aloud when you find it. No drag-and-drop, no timers, no fail states.
-
-The game is in alpha and saves your progress automatically in the browser. The source is open on GitHub.
-
-- **[Play Alembic](https://alembic.lanie.work)** – free, runs in any browser, no account.
-- **[Alembic on GitHub](https://github.com/RareBird15/alembic)** – explore the code or follow development.
+My games and NVDA add-ons live on my [Projects](/projects/) page: Everrealm, Alembic, and Flask & Flame, plus WordPredictor and WindowState.
