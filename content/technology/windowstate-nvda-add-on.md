@@ -66,3 +66,5 @@ WindowState v1.0.0 is available now. It requires NVDA 2026.1 or later.
 **Download:** [github.com/RareBird15/windowState](https://github.com/RareBird15/windowState/releases/tag/v1.0.0)
 
 This is my second NVDA add-on. Feedback welcome.
+
+For the latest version, see the [Projects page](/projects/).
