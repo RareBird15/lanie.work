@@ -14,7 +14,7 @@ aliases:
 - **Website:** [Lanie: Faith, Tech, and Advocacy](https://lanie.work) — My writing, advocacy, and projects.
 - **Email:** [lanie@lanie.work](mailto:lanie@lanie.work) — The most direct way to reach me.
 - **Mastodon:** [@RareBird15@allovertheplace.ca](https://allovertheplace.ca/@RareBird15) — My main social home base for accessibility advocacy and tech talk.
-- **LinkedIn:** [laniecarmelo](https://www.linkedin.com/in/laniecarmelo) — Professional networking and published writing.
+- **LinkedIn:** [rarebird15](https://www.linkedin.com/in/rarebird15) — Professional networking and published writing.
 - **Facebook Page:** [Lanie: Faith, Tech, and Advocacy](https://www.facebook.com/RareBirdLanie/) — Community posts and updates.
 - **GitHub:** [RareBird15](https://github.com/RareBird15) — Source code for Everrealm, WordPredictor, and other projects.
 - **Reddit:** [Laniebird91](https://www.reddit.com/user/Laniebird91/) — Disability and tech discussions.

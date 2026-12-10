@@ -181,7 +181,7 @@ Please read `CONTRIBUTING.md` before submitting changes.
 - **Website:** [lanie.work](https://lanie.work)
 - **Mastodon:** [@RareBird15@allovertheplace.ca](https://allovertheplace.ca/@RareBird15)
 - **GitHub:** [RareBird15](https://github.com/RareBird15)
-- **LinkedIn:** [laniecarmelo](https://www.linkedin.com/in/laniecarmelo/)
+- **LinkedIn:** [rarebird15](https://www.linkedin.com/in/rarebird15/)
 - **Code::Stats:** [RareBird15](https://codestats.net/users/RareBird15)
 
 ## Acknowledgments
