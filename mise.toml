@@ -2,7 +2,7 @@
 go = "1.27.4"
 hugo = "0.171.1"
 node = "24.23.0"
-python = "3.14.7"
+python = "3.15.3"
 uv = "0.13.13"
 wrangler = { version = "latest", allow_builds = [
   "esbuild",
