@@ -90,6 +90,7 @@ A dedicated space for Christians with any disability to find peer support and sp
 I offer three types of appointments. All sessions are conducted over Google Meet.
 
 - **[Usability Testing Session (60 min, $75)](https://calendar.app.google/PoC5QfW34pmc79ee8)** — Moderated accessibility and usability testing for websites, apps, and assistive technology. I'm a blind, multiply disabled screen reader user with professional testing experience.
+- **[Multiply Disabled Lens Review Scoping Call (30 min, free)](https://calendar.app.google/HFxUiq7Vm4278fA77)** — A free call to scope a Multiply Disabled Lens Review of your website or app: we'll identify your critical paths and confirm scope and price.
 - **[Collaboration Call (45 min, free)](https://calendar.app.google/rEBUKD29KkMQwCbk6)** — For collaborators, partners, researchers, or anyone interested in working together on writing, advocacy, or accessibility projects.
 - **[Community Chat (30 min, free)](https://calendar.app.google/FU1smqrGSXBouVbk9)** — A one-on-one conversation for community members, advocates, or anyone who wants to connect.
 
