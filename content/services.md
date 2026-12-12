@@ -33,7 +33,7 @@ I evaluate technology through the framework I document in my **[Accessibility No
 
 ### Accessibility and Usability Testing
 
-I can test a specific website, app, workflow, form, onboarding process, account setup, or feature using NVDA and keyboard navigation.
+I can test a specific website, app, workflow, form, onboarding process, account setup, or feature using NVDA and keyboard navigation. I test as a multiply disabled user, not blindness alone: when a barrier comes from a combination of my disabilities, I say so, because that is where checklists stop and real users get walled out.
 
 This can include feedback on:
 
@@ -44,6 +44,36 @@ This can include feedback on:
 - Confusing or overwhelming workflows.
 - Places where a user may get stuck or be unable to recover.
 - Whether the product works for users with multiple disabilities, not blindness alone.
+
+### Multiply Disabled Lens Review
+
+Your site can pass a WCAG audit and still wall out people whose disabilities stack.
+
+Most audits check one disability at a time: alt text present, contrast ratio, heading order, focus visible. Real users don't arrive one disability at a time. A workflow that works with a screen reader can still fail when fatigue, pain, processing speed, or a second disability enters the picture, and no single criterion catches the interaction.
+
+I review your critical paths the way a multiply disabled user actually travels them, and report where the accommodations conflict, run out, or were never built. Examples of what this catches:
+
+- A session that times out while a user rests, with their place lost when they return.
+- Form errors that are never announced, don't move focus, and leave a screen reader user hunting through the whole form to find what went wrong, while their place and their entries are at risk.
+- A transcript that exists but is one unheaded wall of text, unusable for someone navigating by headings with cognitive fatigue.
+- A checkout that ends in a required phone call or an unintelligible audio CAPTCHA.
+- A help chat that disconnects when replies are slow on a high-pain day.
+- Instructions that disappear on a timer.
+
+What you get:
+
+- A written report walking each critical path: where it breaks, who it walls out, and how severe it is.
+- Findings grouped by interaction: which disabilities collide, and where.
+- Practical fixes, in priority order, written in plain language.
+- A short follow-up exchange to answer questions about the report.
+
+A path is one complete journey, like sign up through confirmation, or checkout through receipt. Not one page.
+
+Pricing: $450 flat for up to 3 critical paths, $600 flat for up to 5. More paths, or a retest after fixes, quoted per project.
+
+This review covers the paths a blind, autistic, chronically ill user travels, and where those needs collide. It is not a legal accessibility audit, WCAG certification, VPAT, or visual design review, and it does not replace one. It finds what those miss: whether a person with stacked disabilities can actually finish what they came to do.
+
+Good fit for: health and chronic illness tools, education platforms, benefits and government-adjacent services, disability-focused products, and any team whose users don't fit the single-disability framework.
 
 ### Product Feedback from a Disabled User
 
