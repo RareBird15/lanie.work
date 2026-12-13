@@ -97,6 +97,9 @@ These tools lower my cognitive load and help me stay organized and secure.
 - **[User Interviews](https://www.userinterviews.com/r/ezgtpeldn):** A research platform where I take part in paid
   studies, including accessibility and technology studies. This is my referral link. If you sign up through it and
   complete a study, I may earn a bonus at no extra cost to you.
+- **[uTest](https://www.utest.com/ref220524):** A testing platform where I've worked since 2016, mostly on
+  accessibility and usability studies. This is my referral link. If you join through it, I may earn a bonus at no
+  extra cost to you.
 
 ## AI Tools and Memory Systems
 
