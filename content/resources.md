@@ -2,7 +2,7 @@
 title: Resources
 slug: resources
 date: 2026-04-13
-lastmod: 2026-10-23
+lastmod: 2026-12-12
 description:
   Tools, platforms, communities, and resources that help me manage technology, accessibility, health, learning, and
   daily life.
@@ -92,6 +92,12 @@ These tools lower my cognitive load and help me stay organized and secure.
 - **[PureTalk](https://www.puretalk.com/):** My mobile service provider. They offer affordable plans and good enough
   coverage for where I live.
 
+## Work and Income
+
+- **[User Interviews](https://www.userinterviews.com/r/ezgtpeldn):** A research platform where I take part in paid
+  studies, including accessibility and technology studies. This is my referral link. If you sign up through it and
+  complete a study, I may earn a bonus at no extra cost to you.
+
 ## AI Tools and Memory Systems
 
 These are AI tools and memory systems I use or have tried to reduce cognitive load, preserve context, and support
@@ -107,8 +113,8 @@ writing, accessibility analysis, planning, and automation experiments.
 
 ### Active Personal Assistant
 
-- **[Hermes Agent](https://hermes-agent.nousresearch.com/):** An AI agent I use for personal assistance and automation.
-  It helps me with email, website updates, writing, and day-to-day tasks.
+- **[Muse](https://muse.ai):** Meta's personal AI agent, and my active personal assistant. Mine is named Wren.
+  It helps me with email, website updates, writing, group prompts, and day-to-day tasks.
 
 ### Experimental or Occasional
 
