@@ -2,7 +2,7 @@
 title: Resources
 slug: resources
 date: 2026-04-13
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description:
   Tools, platforms, communities, and resources that help me manage technology, accessibility, health, learning, and
   daily life.
@@ -57,10 +57,9 @@ These tools lower my cognitive load and help me stay organized and secure.
 - **[TextExpander](https://textexpander.com/?refby=84d64a7104eb90b1):** I use this to manage repetitive typing, reduce
   physical fatigue, and avoid having to remember exact strings of text. If you buy a plan through my referral link, I
   may earn account credit at no extra cost to you.
-- **[Ditto Clipboard Manager](https://ditto-cp.sourceforge.io/):** Lets me keep track of multiple copied items, which
-  cuts down on extra typing.
-- **[Obsidian](https://obsidian.md/):** My note-taking and personal knowledge management app. It's where I keep my
-  notes, projects, and writing plans.
+- **[Clipman](https://github.com/OnjLouis/Clipman):** An accessible clipboard manager for Windows, macOS, Linux, Android, iPhone, and iPad, built for keyboard and screen reader use. It keeps a searchable history of copied items so I do not have to retype or remember exact strings.
+
+- **[Paperback](https://paperback.dev/downloads):** A free ebook and audiobook reader for Windows, macOS, Linux, iOS, and Android, with document scanning and OCR, read aloud, and braille formats. It reads many file formats in one accessible place.
 
 ### Email, Calendar, and Communication
 
@@ -70,27 +69,27 @@ These tools lower my cognitive load and help me stay organized and secure.
   enough with my screen reader for the way I use it.
 - **[Google Tasks](https://tasks.google.com/):** I use this to keep track of my to-dos. It integrates well with Google
   Calendar and Gmail, which helps me stay organized.
-- **[Google Workspace Starter](https://workspace.google.com/):** I use Google Workspace Starter for domain email. It
-  gives me professional email for my domains while still letting me use the Google tools and accessibility workflows I
-  already know.
+- **[Google Workspace Business Standard](https://workspace.google.com):** I use Google Workspace Business Standard for domain email, 2 TB of storage, and Gemini. It gives me professional email for my domains while still letting me use the Google tools and accessibility workflows I already know.
 - **[Google Voice](https://voice.google.com/):** I use Google Voice for texts and calls from my computer. Being able to
   manage communication from my PC matters because desktop workflows are often much easier for me than phone-first ones.
 - **[Discord](https://discord.com/):** I use Discord for community chat. Its API integration capabilities also make it
   useful for workflow automation experiments.
-- **[Unigram (Telegram)](https://unigramdev.github.io/):** My preferred Telegram client on Windows. Its accessibility
-  makes it a reliable messaging platform on both desktop and mobile.
-- **[Pushover](https://pushover.net/):** A notification service that delivers alerts I can't miss, like cron job
-  results, health reminders, or critical system failures. It works across my phone and browser.
+- **[Gram Access](https://andreadessolis.com/en/gramaccess.html):** My main Telegram client on Windows. It is built for screen reader and keyboard use, which the official Telegram desktop app is not.
+
+- **[WhatSnap](https://github.com/aryanchoudharypro/whatSnap):** My WhatsApp client on Windows. It is native, keyboard-first, and built for screen reader users, so I can use WhatsApp groups from my PC instead of my phone.
+
+- **[BlindFB](https://github.com/serrebidev/BlindFB):** An accessible Facebook and Messenger client I use on Windows for easier access than the Facebook website, with native lists and menus my screen reader already knows.
+
+- **[Fedra](https://github.com/trypsynth/fedra):** My preferred Mastodon client on Windows right now, lightweight and built for screen readers and keyboard navigation. I am always exploring others.
+- **[Pushover](https://pushover.net/):** A notification service that delivers alerts I can't miss. Its email gateway is especially useful: I have Gmail forward Fable emails to it, so I get a loud notification sound I can't miss when a test comes in.
 
 ### Security, Hosting, and Network
 
 - **[1Password](https://1password.com/):** My password manager. It's a key part of my online security and peace of mind.
 - **[Cloudflare](https://www.cloudflare.com/):** I use this for DNS and domain management. This site is hosted on
   Cloudflare Pages, which has been reliable and accessible for me.
-- **[Tailscale](https://tailscale.com/):** A zero-config VPN that connects my devices into a private network. I use it
-  for secure device access without opening ports or wrestling with complex network setup.
-- **[PureTalk](https://www.puretalk.com/):** My mobile service provider. They offer affordable plans and good enough
-  coverage for where I live.
+
+- **[Visible](https://www.visible.com/get/?69QQLPT):** My mobile carrier. I switched from PureTalk because I needed more mobile hotspot than PureTalk provided. This is my referral link. If you sign up through it, I may earn account credit at no extra cost to you.
 
 ## Work and Income
 
@@ -108,21 +107,12 @@ writing, accessibility analysis, planning, and automation experiments.
 
 ### Active Tools
 
-- **[Google Gemini](https://gemini.google.com/):** I use this for AI-assisted writing, brainstorming, research, and
-  organizing rough thoughts when I'm overwhelmed.
-- **[Google AI Pro](https://one.google.com/about/google-ai-plans/):** I use Google AI Pro through my personal Google
-  account for Gemini, Google Drive storage, and AI features that are bundled into the plan. It's especially useful
-  because it fits into the Google ecosystem I already use and can be shared with family.
+- **[Google Gemini](https://gemini.google.com/):** I get Gemini through Google Workspace now. I use it for AI-assisted writing, brainstorming, research, and organizing rough thoughts when I am overwhelmed.
 
 ### Active Personal Assistant
 
 - **[Muse](https://muse.ai):** Meta's personal AI agent, and my active personal assistant. Mine is named Wren.
   It helps me with email, website updates, writing, group prompts, and day-to-day tasks.
-
-### Experimental or Occasional
-
-- **[Ollama](https://ollama.com/):** A local AI model runner I plan to use more after my computer upgrade, especially
-  for experiments that would otherwise be limited by API usage or subscription caps.
 
 ## Hardware and Custom Solutions
 
@@ -176,7 +166,7 @@ timed reactions.
 
 - **[Trimps](https://trimps.github.io/):** A deep incremental game that's entirely menu-driven and works perfectly with
   NVDA.
-- **[Evolve](https://pmotschmann.github.io/Evolve/):** A text-based civilization simulation focused on optimization.
+
 - **[A Dark Room](https://adarkroom.doublespeakgames.com/):** A minimalist text-based game focused on resource
   management through menus.
 - **[Stellar Aeon](https://stellaraeon.com:4081/):** A text-based space exploration game with a strategy focus.
@@ -184,6 +174,16 @@ timed reactions.
   through text commands.
 - **[Idle Ant Farm](https://idle-ant-farm.com/):** An idle game about managing an ant farm. It's driven by text and
   numbers, which I can track with my screen reader.
+
+- **[Quiet Grind](https://apps.apple.com/us/app/quiet-grind-idle-rpg/id6795253167):** An idle RPG built to be fully playable with VoiceOver, no ads and no energy bars. It keeps making progress while I am away, so I can check in when I have energy.
+
+- **[Puzzle Garden](https://apps.apple.com/app/id6795156992):** A calm word game for iPhone and iPad, built to be fully playable with VoiceOver.
+
+- **[Nova Mining Inc.](https://apps.apple.com/us/app/nova-mining-inc/id6837509611):** An idle space mining game that plays well with VoiceOver, with sound cues and adjustable spoken announcements.
+
+- **[Letter Bridge](https://www.seminolesentinel.com/puzzles/letter-bridge):** A word game where every word starts with one letter and ends with another. Open Play has no timer, so I can play at my own pace with my keyboard.
+
+- **[Crisol](https://crisolmud.duckdns.org/en/screen-reader.html):** A free fantasy MUD I have been playing, built with screen readers in mind, playable in English or Spanish in a browser or a MUD client at crisolmud.duckdns.org, port 4000.
 
 ## Technical and Disability Communities
 
