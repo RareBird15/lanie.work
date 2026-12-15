@@ -2,7 +2,7 @@
 title: Resources
 slug: resources
 date: 2026-04-13
-lastmod: 2026-12-14
+lastmod: 2026-12-15
 description:
   Tools, platforms, communities, and resources that help me manage technology, accessibility, health, learning, and
   daily life.
@@ -69,7 +69,7 @@ These tools lower my cognitive load and help me stay organized and secure.
   enough with my screen reader for the way I use it.
 - **[Google Tasks](https://tasks.google.com/):** I use this to keep track of my to-dos. It integrates well with Google
   Calendar and Gmail, which helps me stay organized.
-- **[Google Workspace Business Standard](https://workspace.google.com):** I use Google Workspace Business Standard for domain email, 2 TB of storage, and Gemini. It gives me professional email for my domains while still letting me use the Google tools and accessibility workflows I already know.
+- **[Google Workspace Business Standard](https://sharegoogleworkspace.advocate.impact.com/mzbaAm9j):** I use Google Workspace Business Standard for domain email, 2 TB of storage, and Gemini. It gives me professional email for my domains while still letting me use the Google tools and accessibility workflows I already know. This is my referral link. If you sign up through it, I may earn a reward at no extra cost to you.
 - **[Google Voice](https://voice.google.com/):** I use Google Voice for texts and calls from my computer. Being able to
   manage communication from my PC matters because desktop workflows are often much easier for me than phone-first ones.
 - **[Discord](https://discord.com/):** I use Discord for community chat. Its API integration capabilities also make it
