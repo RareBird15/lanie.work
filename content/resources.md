@@ -137,6 +137,12 @@ Managing multiple chronic conditions takes a systems approach.
   important for managing my sensory sensitivities. Unlike most deodorants, it doesn't trigger my skin issues, making it
   a reliable choice for daily use. I'd include a link, but for some reason their site doesn't list deodorants.
 
+## Food and Drink Delivery
+
+- **[Instacart](https://www.instacart.com):** I use Instacart for grocery and restaurant delivery, mostly drinks and food I can tolerate, since the facility provides food but little to drink. If you sign up with my referral code LMOLINAR1FB2D, you get $10 off and I get $10 when you place your first order, at no extra cost to you.
+- **[Uber Eats](https://www.ubereats.com):** I have Uber Eats through Amazon Prime and use it the most of my delivery services. It is actually on the Amazon website, which works better for me than another phone app.
+- **[Grubhub Plus](https://www.grubhub.com):** I have Grubhub Plus through Amazon Prime. I found the Grubhub iOS app not that accessible, so I use the website instead.
+
 ## Learning and Theology
 
 These resources support my writing, advocacy, and spiritual exploration.
