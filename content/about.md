@@ -49,7 +49,7 @@ My work spans writing, advocacy, accessibility testing, and game development:
 - **Flask & Flame:** A screen-reader-first water-sort alchemy game. Sort potions between flasks across 16 story levels,
   with daily puzzles, endless mode, solver help, and soft sounds. Free, browser-based, and open source.
 - **WordPredictor:** an NVDA add-on that predicts the next word as you type and announces it through NVDA's own
-  speech engine. Published to the NVDA store, current version 1.8.2. [Read about
+  speech engine. Published to the NVDA store, current version 1.8.3. [Read about
   WordPredictor](/technology/wordpredictor-nvda-add-on/)
 - **WindowState:** an NVDA add-on that tells you the state of the current window (maximized, restored, minimized,
   or snapped) with NVDA+Shift+T. Published to the NVDA store, current version 1.3.0. [Read about
