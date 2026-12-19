@@ -54,6 +54,12 @@ A structured, low-pressure space for long-form discussion and resource archiving
 
 - **Join:** [MultAbilities on Groups.io](https://groups.io/g/MultAbilities/)
 
+#### MultAbilities (Forum)
+
+Our searchable, linkable home for questions, resources, and answers that should still help someone next year. Public to read and open to join, on purpose. You don't have to perform, commit, or keep up — pausing is allowed, and coming back needs no apology.
+
+- **Join:** [MultAbilities forum](https://multabilities.discourse.group/)
+
 #### MultAbilities (Discord)
 
 A space for real-time text conversation and community engagement.
