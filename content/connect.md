@@ -58,7 +58,7 @@ A structured, low-pressure space for long-form discussion and resource archiving
 
 A space for real-time text conversation and community engagement.
 
-- **Join:** [MultAbilities on Discord](https://discord.gg/8YDDFN2QD)
+- **Join:** [MultAbilities on Discord](https://discord.gg/vKgVEDt)
 
 #### Multiple Disabilities Peer to Peer Support Group (Facebook)
 
