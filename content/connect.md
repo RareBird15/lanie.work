@@ -38,13 +38,13 @@ disabilities.
 
 #### MultAbilities (Slack)
 
-A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape.
+A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape. Includes Sable, an AI assistant who can answer questions about the project, explain concepts, and help you find what you need.
 
 - **Join:** Slack is invite-based. Email me at [lanie@lanie.work](mailto:lanie@lanie.work) or use the [contact form](/contact/) and mention MultAbilities, and I'll send you an invite.
 
 #### MultAbilities (WhatsApp)
 
-Our main outpost for real-time chat for multiply disabled people who want a simple place to talk, with no tech skills needed.
+Real-time chat for multiply disabled people who want a simple place to talk, with no tech skills needed. Small right now, and growing slowly.
 
 - **Join:** [MultAbilities on WhatsApp](https://chat.whatsapp.com/IFxAuUmUuDC0ke26KU14pw)
 
