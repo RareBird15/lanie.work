@@ -31,49 +31,11 @@ notification whenever a new post goes out.
 My advocacy is rooted in the belief that technology should be an act of care. I lead several text-centric communities
 designed to reduce cognitive load and offer humane alternatives to traditional social media.
 
-### Multiple Disabilities Peer Support
+### MultAbilities
 
-These groups, collectively known as **MultAbilities**, focus on the unique challenges of navigating overlapping
-disabilities. The community now has its own home at [multabilities.org](https://multabilities.org), where you can
-read about the mission, take our free course, and find the group that fits how you communicate.
+MultAbilities is the community I founded for multiply disabled people — people whose disabilities overlap, multiply, and sometimes conflict, in a world built for one disability at a time. It has its own home now at [multabilities.org](https://multabilities.org), with our mission, our free course, and every group in one place.
 
-#### MultAbilities (Slack)
-
-A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape.
-
-- **Join:** Slack is invite-based. Email me at [lanie@lanie.work](mailto:lanie@lanie.work) or use the [contact form](/contact/) and mention MultAbilities, and I'll send you an invite.
-
-#### MultAbilities (WhatsApp)
-
-Real-time chat for multiply disabled people who want a simple place to talk, with no tech skills needed. Small right now, and growing slowly.
-
-- **Join:** [MultAbilities on WhatsApp](https://chat.whatsapp.com/IFxAuUmUuDC0ke26KU14pw)
-
-#### MultAbilities (Groups.io)
-
-A structured, low-pressure space for long-form discussion and resource archiving.
-
-- **Join:** [MultAbilities on Groups.io](https://groups.io/g/MultAbilities/)
-
-#### MultAbilities (Forum)
-
-Our searchable, linkable home for questions, resources, and answers that should still help someone next year. Public to read and open to join, on purpose. You don't have to perform, commit, or keep up — pausing is allowed, and coming back needs no apology.
-
-- **Join:** [MultAbilities forum](https://multabilities.discourse.group/)
-
-#### MultAbilities (Discord)
-
-A space for real-time text conversation and community engagement.
-
-- **Join:** [MultAbilities on Discord](https://discord.gg/vKgVEDt)
-
-#### Multiple Disabilities Peer to Peer Support Group (Facebook)
-
-A broad hub for connection and shared community history. This group keeps its original name to maintain its established
-presence following a community merger.
-
-- **Join:**
-  [Multiple Disabilities Peer to Peer Support Group on Facebook](https://www.facebook.com/groups/multipledisabilities)
+To find your door — forum, Facebook, Discord, Slack, WhatsApp, or email — start at [Join our groups](https://multabilities.org/join-our-groups/). Each group fits a different way of communicating, and there's no wrong choice.
 
 ### Gaming Communities
 
