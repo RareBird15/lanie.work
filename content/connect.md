@@ -34,11 +34,12 @@ designed to reduce cognitive load and offer humane alternatives to traditional s
 ### Multiple Disabilities Peer Support
 
 These groups, collectively known as **MultAbilities**, focus on the unique challenges of navigating overlapping
-disabilities.
+disabilities. The community now has its own home at [multabilities.org](https://multabilities.org), where you can
+read about the mission, take our free course, and find the group that fits how you communicate.
 
 #### MultAbilities (Slack)
 
-A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape. Includes Sable, an AI assistant who can answer questions about the project, explain concepts, and help you find what you need.
+A working community for people with multiple disabilities and the allies who want to help build with us. This is where MultAbilities Academy is taking shape.
 
 - **Join:** Slack is invite-based. Email me at [lanie@lanie.work](mailto:lanie@lanie.work) or use the [contact form](/contact/) and mention MultAbilities, and I'll send you an invite.
 
