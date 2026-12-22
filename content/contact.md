@@ -52,7 +52,9 @@ If the form below doesn't load or submit, or if Turnstile is blocking you, email
   This email option is the accessibility fallback for no-JS and form-failure cases.
 </noscript>
 
-<form action="https://formspree.io/f/mqergapg" method="POST">
+<form action="/api/contact" method="POST">
+  <input type="hidden" name="form_loaded_at" id="form-loaded-at" value="">
+  <script>document.getElementById("form-loaded-at").value = Date.now();</script>
   <div>
     <label for="name">Name:</label>
     <br>
@@ -71,8 +73,8 @@ If the form below doesn't load or submit, or if Turnstile is blocking you, email
     <input type="text" id="subject" name="subject" maxlength="150" required>
   </div>
   <div style="display:none;" aria-hidden="true">
-    <label for="website_url">Leave this field blank</label>
-    <input type="text" id="website_url" name="website_url" autocomplete="off" tabindex="-1">
+    <label for="contact-fax-ext">Leave this field blank</label>
+    <input type="text" id="contact-fax-ext" name="contact_fax_ext" autocomplete="off" tabindex="-1">
   </div>
   <br>
   <div>
