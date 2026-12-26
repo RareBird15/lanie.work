@@ -45,7 +45,7 @@ This can include feedback on:
 - Places where a user may get stuck or be unable to recover.
 - Whether the product works for users with multiple disabilities, not blindness alone.
 
-Live session: 60 minutes, $75. Written review of one path with follow-up: $150 flat. A path is one complete journey, like sign up through confirmation, or checkout through receipt, not the whole site or app.
+Live session: 60 minutes, $75. I test one path live with you watching or listening, think-aloud, and you get a short written summary of what we found. Written review of one path with follow-up: $150 flat. A path is one complete journey, like sign up through confirmation, or checkout through receipt, not the whole site or app.
 
 ### Multiply Disabled Lens Review
 
