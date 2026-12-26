@@ -45,6 +45,8 @@ This can include feedback on:
 - Places where a user may get stuck or be unable to recover.
 - Whether the product works for users with multiple disabilities, not blindness alone.
 
+Live session: 60 minutes, $75. Written review with follow-up: $150 flat.
+
 ### Multiply Disabled Lens Review
 
 Your site can pass a WCAG audit and still wall out people whose disabilities stack.
@@ -73,7 +75,7 @@ Pricing: $450 flat for up to 3 critical paths, $600 flat for up to 5. More paths
 
 This review covers the paths a blind, autistic, chronically ill user travels, and where those needs collide. It is not a legal accessibility audit, WCAG certification, VPAT, or visual design review, and it does not replace one. It finds what those miss: whether a person with stacked disabilities can actually finish what they came to do.
 
-Book a [free 30-minute scoping call](https://calendar.app.google/HFxUiq7Vm4278fA77) to identify your critical paths and confirm scope and price.
+Book a [free 30-minute scoping call](https://calendar.app.google/HFxUiq7Vm4278fA77) to identify your critical paths and confirm scope and price, or email me your critical paths and I'll reply with scope and price in writing.
 
 Good fit for: health and chronic illness tools, education platforms, benefits and government-adjacent services, disability-focused products, and any team whose users don't fit the single-disability framework.
 
@@ -177,7 +179,7 @@ Depending on the project, I can provide:
 
 ## How I Work
 
-I work best asynchronously and with a clearly defined task or workflow.
+You get written findings you can share with your whole team, on your schedule, no meeting required. Live sessions are available when a call genuinely helps, with an agenda sent ahead so we use the time well. A clearly defined task or workflow helps me give you useful feedback.
 
 A good project usually includes:
 
