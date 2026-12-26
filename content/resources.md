@@ -2,7 +2,7 @@
 title: Resources
 slug: resources
 date: 2026-04-13
-lastmod: 2026-12-15
+lastmod: 2026-12-26
 description:
   Tools, platforms, communities, and resources that help me manage technology, accessibility, health, learning, and
   daily life.
@@ -47,6 +47,9 @@ These are the core tools I use to access computers, phones, and the web.
 - **[Hugo](https://gohugo.io/):** The static site generator behind this website. It builds fast and has accessible
   themes that need little tweaking.
 - **[GitHub](https://github.com/):** Where the source for this site, Everrealm, and my other projects lives.
+- **[Buttondown](https://buttondown.com/refer/RareBird15):** Buttondown is the email newsletter service I use for this site. I upgraded for the RSS-to-email feature, so my posts go out to subscribers automatically. In August 2026 my payment failed while I was in the nursing home. I wrote and explained my situation, and they added a permanent 50% discount to my account. Passkey login, so I don't have to type a password, and keyboard navigation throughout the app. If cost is a barrier for you, ask them directly. They listened to me.
+
+  [Try Buttondown](https://buttondown.com/refer/RareBird15) — this is my referral link. You get $9 off your first month, and I earn a commission if you sign up and pay.
 
 ## Productivity, Communication, and Digital Security
 
