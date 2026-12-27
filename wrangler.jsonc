@@ -9,6 +9,7 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  "previews": {}
 }
 // Workers Builds: Hugo pinned via HUGO_VERSION build variable
