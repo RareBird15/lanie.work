@@ -34,10 +34,6 @@ run = "uv run pre-commit run --all-files"
 description = "Run sync, checks, and production build"
 run = "mise run sync && mise run check && mise run build"
 
-[tasks.publish-buffer]
-description = "Build site and queue latest post to Buffer"
-run = "hugo --minify && uv run ./scripts/publish_latest_to_buffer.py"
-
 [tasks.worker-dev]
 description = "Run Cloudflare Worker locally"
 run = "cd services/form-handler && wrangler dev"

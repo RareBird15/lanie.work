@@ -59,40 +59,11 @@ hugo server
 hugo
 
 # Run Python helper scripts
-uv run ./scripts/get_buffer_org_ids.py
+uv run ./scripts/check_taxonomy.py
 
 # Run pre-commit checks manually
 uv run pre-commit run --all-files
 ```
-
-## Buffer Publishing Workflow
-
-The site uses Buffer for social publishing instead of calling each social platform directly.
-
-The publishing helper script:
-
-1. Reads the generated Hugo RSS feed.
-2. Finds the latest post.
-3. Queues it to configured Buffer channels.
-4. Records the queued post in `data/buffer-published.json`.
-5. Skips posts that were already queued.
-
-Before testing the publish script, build the site:
-
-```bash
-hugo
-uv run ./scripts/publish_latest_to_buffer.py
-```
-
-Required environment variables:
-
-```bash
-BUFFER_API_KEY=your_buffer_api_key
-BUFFER_CHANNEL_IDS=comma,separated,buffer,channel,ids
-BUFFER_FACEBOOK_CHANNEL_IDS=comma,separated,facebook,channel,ids
-```
-
-Do not commit API keys or secrets.
 
 ## Pre-commit Hooks
 
@@ -226,7 +197,6 @@ Guidelines:
 - Prefer clear error messages.
 - Do not hard-code API keys or secrets.
 - Read secrets from environment variables.
-- Avoid platform-specific API integrations when Buffer can handle the publishing layer.
 
 ## Accessibility Standards
 

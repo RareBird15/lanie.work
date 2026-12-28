@@ -11,7 +11,6 @@ work.
 - **Accessible design:** Built with low cognitive load, keyboard navigation, and screen reader usability in mind.
 - **Static site:** Built with [Hugo](https://gohugo.io/) for fast, reliable static publishing.
 - **Automated deployment:** Deployed through GitHub Actions and Cloudflare Pages.
-- **Social publishing helper:** Python helper scripts can queue new posts to Buffer-connected social channels.
 - **Contact form:** Handled by [Formspree](https://formspree.io) with Turnstile spam protection. The previous Cloudflare Worker (`services/form-handler/`) is deprecated and no longer deployed.
 - **Newsletter:** Handled by [Buttondown](https://buttondown.com/RareBird15) with RSS-to-email automation. Subscribers get an email automatically each time a new post is published.
 
@@ -78,53 +77,11 @@ This generates the static site in:
 public/
 ```
 
-## Buffer Publishing Scripts
-
-This repository includes Python helper scripts for Buffer-based social publishing.
-
-The main publish script reads the generated Hugo RSS feed, finds the latest post, queues it to Buffer, and records what
-has already been queued so rebuilds do not repeatedly queue the same post.
-
-Required environment variables:
-
-```bash
-BUFFER_API_KEY=your_buffer_api_key
-BUFFER_CHANNEL_IDS=comma,separated,buffer,channel,ids
-BUFFER_FACEBOOK_CHANNEL_IDS=comma,separated,facebook,channel,ids
-```
-
-Useful scripts:
-
-```bash
-# List Buffer organizations and channels
-uv run ./scripts/get_buffer_org_ids.py
-
-# Queue a harmless test post
-uv run ./scripts/test_buffer_post.py
-
-# Queue the latest generated RSS post to Buffer
-uv run ./scripts/publish_latest_to_buffer.py
-```
-
-Before running the publish script, build the site so the RSS feed exists:
-
-```bash
-hugo
-uv run ./scripts/publish_latest_to_buffer.py
-```
-
-The publish state is stored in:
-
-```text
-data/buffer-published.json
-```
-
 ## Project Structure
 
 ```text
 lanie.work/
 ├── content/                         # Hugo content files
-├── data/                            # Data files, including Buffer publish state
 ├── layouts/                         # Hugo layout overrides, if any
 ├── public/                          # Generated site output
 ├── scripts/                         # Python helper scripts

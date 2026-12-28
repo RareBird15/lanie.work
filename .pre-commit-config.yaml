@@ -69,7 +69,7 @@ repos:
       - id: codespell
         name: Check spelling
         args: ["--ignore-words=.codespell-ignore.txt"]
-        exclude: ^(package(-lock)?\.json|LICENSE|CNAME|go\.sum|uv\.lock|data/buffer-published\.json)$
+        exclude: ^(package(-lock)?\.json|LICENSE|CNAME|go\.sum|uv\.lock)$
 
   # Shell script linting
   - repo: local
