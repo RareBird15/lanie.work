@@ -92,7 +92,7 @@ These tools lower my cognitive load and help me stay organized and secure.
 - **[Cloudflare](https://www.cloudflare.com/):** I use this for DNS and domain management. This site is hosted on
   Cloudflare Pages, which has been reliable and accessible for me.
 
-- **[Visible](https://www.visible.com/get/?69QQLPT):** My mobile carrier. I switched from PureTalk because I needed more mobile hotspot than PureTalk provided. This is my referral link. If you sign up through it, I may earn account credit at no extra cost to you.
+- **[US Mobile](https://www.usmobile.com/referrals?referrer=10E18851&name=Lanie&utm_campaign=referrals_2026):** My mobile carrier. I switched from Visible because I needed strong mobile hotspot and better upload speeds. This is my referral link. If you join through it and port in a number, we each get $30.
 
 ## Work and Income
 
