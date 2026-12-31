@@ -2,7 +2,7 @@
 title: Resources
 slug: resources
 date: 2026-04-13
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 description:
   Tools, platforms, communities, and resources that help me manage technology, accessibility, health, learning, and
   daily life.
@@ -38,6 +38,10 @@ These are the core tools I use to access computers, phones, and the web.
   highly customizable, which matters a lot in my workflow.
 - **[VoiceOver](https://www.apple.com/accessibility/features/?vision):** I use this on my iPhone for mobile
   accessibility. It lets me use my phone with gestures, braille, and speech.
+- **[JKey](https://apps.apple.com/app/id6746700520):** A free iPhone and iPad keyboard that groups the alphabet into
+  five large clusters and predicts the word from the clusters I tap. It's built VoiceOver-first by a blind developer,
+  Jamie Wallace of Doxie Media, and it's the first phone keyboard that has ever actually worked for me. I wrote about
+  it in [The Keyboard That Finally Worked](https://lanie.work/technology/the-keyboard-that-finally-worked/).
 - **[Google Chrome](https://www.google.com/chrome/):** My preferred browser for web-based tasks. It works well with my
   screen reader, and most of my web work happens there. Chrome Autobrowse can also help when I run into inaccessible
   sites.
