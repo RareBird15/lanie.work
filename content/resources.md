@@ -61,8 +61,6 @@ These tools lower my cognitive load and help me stay organized and secure.
 
 ### Writing and Daily Organization
 
-  physical fatigue, and avoid having to remember exact strings of text. If you buy a plan through my referral link, I
-  may earn account credit at no extra cost to you.
 - **[Clipman](https://github.com/OnjLouis/Clipman):** An accessible clipboard manager for Windows, macOS, Linux, Android, iPhone, and iPad, built for keyboard and screen reader use. It keeps a searchable history of copied items so I do not have to retype or remember exact strings.
 
 - **[Paperback](https://paperback.dev/downloads):** A free ebook and audiobook reader for Windows, macOS, Linux, iOS, and Android, with document scanning and OCR, read aloud, and braille formats. It reads many file formats in one accessible place.
