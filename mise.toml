@@ -1,9 +1,9 @@
 [tools]
 go = "1.27.5"
-hugo = "0.173.2"
+hugo = "0.174.0"
 node = "26.15.1"
-python = "3.14.7"
-uv = "0.13.13"
+python = "3.15.3"
+uv = "0.14.0"
 wrangler = { version = "latest", allow_builds = [
   "esbuild",
   "sharp",
